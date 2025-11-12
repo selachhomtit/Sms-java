@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="javadocs">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Downloads/Telegram Desktop/text-table-formatter-1.1.2/lib/text-table-formatter-1.1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="file://$USER_HOME$/Downloads/Telegram Desktop/text-table-formatter-1.1.2/docs/javadocs" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="file://$USER_HOME$/Downloads/Telegram Desktop/text-table-formatter-1.1.2/some-examples" />
+    </SOURCES>
+  </library>
+</component>
